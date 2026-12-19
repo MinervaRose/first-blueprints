@@ -162,7 +162,7 @@ Some of my favourite technical explorations were not assessed projects at all. T
 
 ### fast.ai and independent computer vision experiments
 
-I was also exploring the wonderfully practical world of [fast.ai](https://www.fast.ai/), including the use of custom datasets and applications of computer vision beyond the formal curriculum.
+My [fast.ai](https://www.fast.ai/) explorations took a delightfully eclectic turn in early 2020. I trained image classifiers to distinguish croissants from pains au chocolat, identify butterfly species, recognise Doctor Who villains and determine whether a flame was an ordinary fire or, rather more importantly, Calcifer. Beneath the whimsy, these experiments offered opportunities to explore dataset construction, transfer learning and model evaluation.
 
 | Year | Project | Exploration |
 |---|---|---|
