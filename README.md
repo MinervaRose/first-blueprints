@@ -166,8 +166,13 @@ My [fast.ai](https://www.fast.ai/) explorations took a delightfully eclectic tur
 
 | Year | Project | Exploration |
 |---|---|---|
-| 2019 | [Custom Dataset and Classifier](https://github.com/MinervaRose/fast-ai-custom-dataset-and-classifier/tree/master) | Custom image datasets and classification |
-| 2020 | [COVID-19 X-Ray Classifier](https://github.com/MinervaRose/fastai-covid19-toy-X-ray-classifier-not-for-diagnosis) | Transfer learning, medical imaging, use of public research datasets |
+| 2020 | [Fire or Calcifer?](https://github.com/MinervaRose/fast-ai-custom-dataset-and-classifier/blob/master/fire_or_calcifer_classifier.ipynb) | ResNet-34 · Ordinary fire versus a powerful fire demon |
+| 2020 | [Doctor Who Villains](https://github.com/MinervaRose/fast-ai-custom-dataset-and-classifier/blob/master/Fast_AI_Dr_Who_Classifier.ipynb) | ResNet-50 · Five extraterrestrial villain categories |
+| 2020 | [Bakery Classifier](https://github.com/MinervaRose/fast-ai-custom-dataset-and-classifier/blob/master/Bakery_custom_data_set_and_classifier.ipynb) | ResNet-34 · Croissants, baguettes and pains au chocolat |
+| 2020 | [Leeds Butterfly Classifier](https://github.com/MinervaRose/fast-ai-custom-dataset-and-classifier/blob/master/Butterfly_Leeds_classifier.ipynb) | ResNet-18 · Butterfly species classification |
+| 2020 | [COVID-19 X-Ray Classifier](https://github.com/MinervaRose/fastai-covid19-toy-X-ray-classifier-not-for-diagnosis) | Transfer learning · Medical imaging · Educational experiment, not for diagnosis |
+
+[Explore the fast.ai custom datasets and classifiers repository →](https://github.com/MinervaRose/fast-ai-custom-dataset-and-classifier)
 
 The pandemic-era X-ray classifier was a small educational experiment inspired by the open sharing of data and research during COVID-19. It was not clinically validated and must not be used for diagnosis, screening, treatment decisions or any other medical purpose.
 
